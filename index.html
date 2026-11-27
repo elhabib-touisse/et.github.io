@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elhabib Touisse — Machine Learning, Deep Learning &amp; Mathématiques</title>
+  <meta name="description" content="Portfolio personnel d'Elhabib Touisse : Machine Learning, Deep Learning, mathématiques appliquées et programmation GPU." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="site-name">Elhabib Touisse</a>
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="#projets" data-i18n="navProjects">Projets</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+        <button type="button" id="lang-toggle" class="lang-btn" aria-label="Switch language">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container page-content">
+    <!-- En-tête : Photo + Accroche + GitHub & LinkedIn -->
+    <section class="intro-section">
+      <div class="intro-photo-wrap">
+        <img
+          src="./assets/profile.jpg"
+          alt="Elhabib Touisse"
+          width="1024"
+          height="971"
+          class="intro-photo"
+        />
+      </div>
+
+      <div class="intro-info">
+        <h1>Elhabib Touisse</h1>
+        <p class="intro-role" data-i18n="introRole">
+          Machine Learning · Deep Learning · Mathématiques · Programmation GPU
+        </p>
+        <p class="intro-bio" data-i18n="introBio">
+          Intéressé par le Machine Learning, le Deep Learning, les mathématiques appliquées et la programmation GPU.
+        </p>
+
+        <div class="intro-links">
+          <a href="https://github.com/elhabib-touisse" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.27 5.68.42.36.79 1.07.79 2.16v3.2c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+            </svg>
+            GitHub
+          </a>
+
+          <a href="https://www.linkedin.com/in/elhabibtouisse/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets GitHub -->
+    <section id="projets" class="section-block">
+      <h2 data-i18n="projectsHeading">Projets</h2>
+
+      <div class="projects-list">
+        <article class="project-item">
+          <div class="project-head">
+            <h3>
+              <a href="https://github.com/elhabib-touisse/survival-analysis-aml" target="_blank" rel="noopener noreferrer">
+                survival-analysis-aml
+              </a>
+            </h3>
+            <span class="project-tag" data-i18n="p1Tag">ML · Deep Learning · Survie</span>
+          </div>
+          <p class="project-desc" data-i18n="p1Desc">
+            Benchmark statistique et Deep Learning en analyse de survie sur la leucémie myéloïde aiguë (3 173 patients, 73 covariables clinico-cytogénétiques et agrégation de mutations somatiques) : modèle de Cox (résidus de Schoenfeld), arbre de survie, Random Survival Forest, Gradient Boosting de Cox, DeepSurv et PC-Hazard. Validation croisée à 5 plis, test externe et métriques IPCW &amp; calibration.
+          </p>
+          <p class="project-tech">Python · PyTorch · scikit-survival · lifelines · scikit-learn · NumPy</p>
+          <div class="project-links">
+            <a href="https://github.com/elhabib-touisse/survival-analysis-aml" target="_blank" rel="noopener noreferrer" data-i18n="viewGithub">Voir sur GitHub ↗</a>
+            <a href="https://htmlpreview.github.io/?https://github.com/elhabib-touisse/survival-analysis-aml/blob/main/analyse_survie_leucemie_aigue.html" target="_blank" rel="noopener noreferrer" data-i18n="viewHtml">Notebook HTML ↗</a>
+          </div>
+        </article>
+
+        <article class="project-item">
+          <div class="project-head">
+            <h3>
+              <a href="https://github.com/elhabib-touisse/survival-ml-pycox" target="_blank" rel="noopener noreferrer">
+                survival-ml-pycox
+              </a>
+            </h3>
+            <span class="project-tag" data-i18n="p2Tag">ML · Deep Learning · Survie</span>
+          </div>
+          <p class="project-desc" data-i18n="p2Desc">
+            Comparaison de méthodes classiques et neuronales d'analyse de survie (Cox PH, Random Survival Forest, Survival SVM, Gradient Boosting de Cox, DeepSurv, DeepHit) sur les jeux de données METABRIC, GBSG et SUPPORT, avec évaluation par C-index (Harrell &amp; Uno IPCW), Brier Score et calibration.
+          </p>
+          <p class="project-tech">Python · PyTorch · pycox · torchtuples · scikit-survival · lifelines</p>
+          <div class="project-links">
+            <a href="https://github.com/elhabib-touisse/survival-ml-pycox" target="_blank" rel="noopener noreferrer" data-i18n="viewGithub">Voir sur GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-item">
+          <div class="project-head">
+            <h3>
+              <a href="https://github.com/elhabib-touisse/airquality" target="_blank" rel="noopener noreferrer">
+                airquality
+              </a>
+            </h3>
+            <span class="project-tag" data-i18n="p3Tag">ML · Deep Learning · Séries temporelles</span>
+          </div>
+          <p class="project-desc" data-i18n="p3Desc">
+            Prédiction des concentrations de polluants atmosphériques (CO, NO₂, NOx, C₆H₆) sur AirQualityUCI : nettoyage avec skrub, ACP, comparaison de régressions linéaires, Ridge, Lasso, Kernel Ridge (noyau RBF) et réseau de neurones dense (TensorFlow/Keras), avec validation temporelle via TimeSeriesSplit.
+          </p>
+          <p class="project-tech">Python · scikit-learn · TensorFlow / Keras · skrub · pandas · Seaborn</p>
+          <div class="project-links">
+            <a href="https://github.com/elhabib-touisse/airquality" target="_blank" rel="noopener noreferrer" data-i18n="viewGithub">Voir sur GitHub ↗</a>
+            <a href="https://github.com/elhabib-touisse/airquality/blob/main/airquality.ipynb" target="_blank" rel="noopener noreferrer" data-i18n="viewNotebook">Notebook ↗</a>
+          </div>
+        </article>
+
+        <article class="project-item">
+          <div class="project-head">
+            <h3>
+              <a href="https://github.com/elhabib-touisse/localisation" target="_blank" rel="noopener noreferrer">
+                localisation
+              </a>
+            </h3>
+            <span class="project-tag" data-i18n="p4Tag">Optimisation · PyTorch</span>
+          </div>
+          <p class="project-desc" data-i18n="p4Desc">
+            Implémentation et comparaison d'algorithmes d'optimisation numérique (Gauss-Newton, Levenberg-Marquardt, descentes de gradient à pas fixe/optimal et relaxation SDP par gradient projeté) via autodiff PyTorch pour la localisation par trilatération et le cas GPS avec biais d'horloge inconnu.
+          </p>
+          <p class="project-tech">Python · PyTorch · NumPy · SciPy · Matplotlib</p>
+          <div class="project-links">
+            <a href="https://github.com/elhabib-touisse/localisation" target="_blank" rel="noopener noreferrer" data-i18n="viewGithub">Voir sur GitHub ↗</a>
+            <a href="https://github.com/elhabib-touisse/localisation/blob/main/locatri.ipynb" target="_blank" rel="noopener noreferrer" data-i18n="viewNotebook">Notebook ↗</a>
+          </div>
+        </article>
+
+        <article class="project-item">
+          <div class="project-head">
+            <h3>
+              <a href="https://github.com/elhabib-touisse/bjj-grappling-data-analysis1" target="_blank" rel="noopener noreferrer">
+                bjj-grappling-data-analysis1
+              </a>
+            </h3>
+            <span class="project-tag" data-i18n="p5Tag">Statistique · Clustering &amp; ACP</span>
+          </div>
+          <p class="project-desc" data-i18n="p5Desc">
+            Analyse statistique multivariée sur 518 combattants : validation par bootstrap, clustering K-Means (K = 4) et réduction de dimension par ACP.
+          </p>
+          <p class="project-tech">Python · scikit-learn · pandas · NumPy · skrub · Matplotlib</p>
+          <div class="project-links">
+            <a href="https://github.com/elhabib-touisse/bjj-grappling-data-analysis1" target="_blank" rel="noopener noreferrer" data-i18n="viewGithub">Voir sur GitHub ↗</a>
+            <a href="https://github.com/elhabib-touisse/bjj-grappling-data-analysis1/blob/main/notebooks/bjj_analysis.ipynb" target="_blank" rel="noopener noreferrer" data-i18n="viewNotebook">Notebook ↗</a>
+            <a href="https://github.com/elhabib-touisse/bjj-grappling-data-analysis1/blob/main/reports/rapportbjj.pdf" target="_blank" rel="noopener noreferrer" data-i18n="viewReport">Rapport PDF ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-block">
+      <h2 data-i18n="contactHeading">Contactez-moi</h2>
+      <div class="contact-box">
+        <p class="contact-intro" data-i18n="contactIntro">
+          Pour échanger à propos de mes projets ou de sujets en Machine Learning, Deep Learning, mathématiques ou programmation GPU :
+        </p>
+
+        <form id="contact-form" class="contact-form">
+          <div class="form-grid">
+            <div class="form-row">
+              <label for="contact-name" data-i18n="labelName">Nom</label>
+              <input id="contact-name" name="name" type="text" required data-i18n-placeholder="phName" placeholder="Votre nom" />
+            </div>
+
+            <div class="form-row">
+              <label for="contact-reply" data-i18n="labelEmail">Votre email</label>
+              <input id="contact-reply" name="email" type="email" required data-i18n-placeholder="phEmail" placeholder="vous@exemple.com" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="contact-subject" data-i18n="labelSubject">Objet</label>
+            <input id="contact-subject" name="subject" type="text" required data-i18n-placeholder="phSubject" placeholder="Sujet du message" />
+          </div>
+
+          <div class="form-row">
+            <label for="contact-message" data-i18n="labelMessage">Message</label>
+            <textarea id="contact-message" name="message" rows="4" required data-i18n-placeholder="phMessage" placeholder="Votre message..."></textarea>
+          </div>
+
+          <p id="form-status" class="form-status" role="status" aria-live="polite" hidden></p>
+
+          <div class="form-actions">
+            <button type="submit" id="submit-btn" class="btn btn-primary" data-i18n="btnSend">Envoyer un message</button>
+            <a href="https://www.linkedin.com/in/elhabibtouisse/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn ↗</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Elhabib Touisse</span>
+      <div class="footer-links">
+        <a href="https://github.com/elhabib-touisse" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span>·</span>
+        <a href="https://www.linkedin.com/in/elhabibtouisse/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span>·</span>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      /*
+       * Pour activer l'envoi anonyme sans jamais exposer votre adresse email sur le site :
+       * créez un formulaire gratuit sur https://formspree.io (lié à votre adresse mail)
+       * puis collez son URL ci-dessous, ex : "https://formspree.io/f/votre_id"
+       */
+      var FORM_ENDPOINT = "https://formspree.io/f/xzerqpvy";
+
+      var I18N = {
+        fr: {
+          pageTitle: "Elhabib Touisse — Machine Learning, Deep Learning & Mathématiques",
+          navProjects: "Projets",
+          navContact: "Contact",
+          toggleLabel: "EN",
+          introRole: "Machine Learning · Deep Learning · Mathématiques · Programmation GPU",
+          introBio: "Intéressé par le Machine Learning, le Deep Learning, les mathématiques appliquées et la programmation GPU.",
+          projectsHeading: "Projets",
+          p1Tag: "ML · Deep Learning · Survie",
+          p1Desc: "Benchmark statistique et Deep Learning en analyse de survie sur la leucémie myéloïde aiguë (3 173 patients, 73 covariables clinico-cytogénétiques et agrégation de mutations somatiques) : modèle de Cox (résidus de Schoenfeld), arbre de survie, Random Survival Forest, Gradient Boosting de Cox, DeepSurv et PC-Hazard. Validation croisée à 5 plis, test externe et métriques IPCW & calibration.",
+          p2Tag: "ML · Deep Learning · Survie",
+          p2Desc: "Comparaison de méthodes classiques et neuronales d'analyse de survie (Cox PH, Random Survival Forest, Survival SVM, Gradient Boosting de Cox, DeepSurv, DeepHit) sur les jeux de données METABRIC, GBSG et SUPPORT, avec évaluation par C-index (Harrell & Uno IPCW), Brier Score et calibration.",
+          p3Tag: "ML · Deep Learning · Séries temporelles",
+          p3Desc: "Prédiction des concentrations de polluants atmosphériques (CO, NO₂, NOx, C₆H₆) sur AirQualityUCI : nettoyage avec skrub, ACP, comparaison de régressions linéaires, Ridge, Lasso, Kernel Ridge (noyau RBF) et réseau de neurones dense (TensorFlow/Keras), avec validation temporelle via TimeSeriesSplit.",
+          p4Tag: "Optimisation · PyTorch",
+          p4Desc: "Implémentation et comparaison d'algorithmes d'optimisation numérique (Gauss-Newton, Levenberg-Marquardt, descentes de gradient à pas fixe/optimal et relaxation SDP par gradient projeté) via autodiff PyTorch pour la localisation par trilatération et le cas GPS avec biais d'horloge inconnu.",
+          p5Tag: "Statistique · Clustering & ACP",
+          p5Desc: "Analyse statistique multivariée sur 518 combattants : validation par bootstrap, clustering K-Means (K = 4) et réduction de dimension par ACP.",
+          viewGithub: "Voir sur GitHub ↗",
+          viewHtml: "Notebook HTML ↗",
+          viewNotebook: "Notebook ↗",
+          viewReport: "Rapport PDF ↗",
+          contactHeading: "Contactez-moi",
+          contactIntro: "Pour échanger à propos de mes projets ou de sujets en Machine Learning, Deep Learning, mathématiques ou programmation GPU :",
+          labelName: "Nom",
+          labelEmail: "Votre email",
+          labelSubject: "Objet",
+          labelMessage: "Message",
+          phName: "Votre nom",
+          phEmail: "vous@exemple.com",
+          phSubject: "Sujet du message",
+          phMessage: "Votre message...",
+          btnSend: "Envoyer un message",
+          btnSending: "Envoi...",
+          statusSent: "Message envoyé avec succès !",
+          statusError: "Impossible d'envoyer le message pour le moment. Vous pouvez me contacter via LinkedIn.",
+          statusUnconfigured: "Formulaire prêt : ajoutez votre endpoint Formspree dans index.html pour activer la réception des messages sans exposer d'email. En attendant, vous pouvez me joindre sur LinkedIn."
+        },
+        en: {
+          pageTitle: "Elhabib Touisse — Machine Learning, Deep Learning & Mathematics",
+          navProjects: "Projects",
+          navContact: "Contact",
+          toggleLabel: "FR",
+          introRole: "Machine Learning · Deep Learning · Mathematics · GPU Programming",
+          introBio: "Interested in Machine Learning, Deep Learning, applied mathematics, and GPU programming.",
+          projectsHeading: "Projects",
+          p1Tag: "ML · Deep Learning · Survival",
+          p1Desc: "Statistical and Deep Learning survival analysis benchmark on Acute Myeloid Leukemia (3,173 patients, 73 clinico-cytogenetic and somatic-mutation features): Cox PH (Schoenfeld residuals), Survival Tree, Random Survival Forest, Cox Gradient Boosting, DeepSurv, and PC-Hazard. 5-fold CV, held-out test set, IPCW & calibration metrics.",
+          p2Tag: "ML · Deep Learning · Survival",
+          p2Desc: "Comparison of classical and neural survival analysis models (Cox PH, Random Survival Forest, Survival SVM, Cox Gradient Boosting, DeepSurv, DeepHit) across METABRIC, GBSG, and SUPPORT cohorts using Harrell & Uno IPCW C-index, Brier Score, and calibration.",
+          p3Tag: "ML · Deep Learning · Time Series",
+          p3Desc: "Air pollutant concentration prediction (CO, NO₂, NOx, C₆H₆) on AirQualityUCI: automated cleaning with skrub, PCA, comparison of OLS, Ridge, Lasso, RBF Kernel Ridge, and a dense neural network (TensorFlow/Keras), with temporal leakage control via TimeSeriesSplit.",
+          p4Tag: "Optimization · PyTorch",
+          p4Desc: "Implementation and benchmark of numerical optimization algorithms (Gauss-Newton, Levenberg-Marquardt, fixed/optimal step gradient descent, and SDP relaxation via projected gradient) using PyTorch autodiff for noisy trilateration and GPS clock-bias localization.",
+          p5Tag: "Statistics · Clustering & PCA",
+          p5Desc: "Multivariate statistical analysis across 518 fighters: bootstrap robustness validation, K-Means clustering (K = 4), and PCA dimensionality reduction.",
+          viewGithub: "View on GitHub ↗",
+          viewHtml: "HTML Notebook ↗",
+          viewNotebook: "Notebook ↗",
+          viewReport: "PDF Report ↗",
+          contactHeading: "Contact Me",
+          contactIntro: "Want to discuss my projects or topics in Machine Learning, Deep Learning, mathematics, or GPU programming? Send a message below:",
+          labelName: "Name",
+          labelEmail: "Your email",
+          labelSubject: "Subject",
+          labelMessage: "Message",
+          phName: "Your name",
+          phEmail: "you@example.com",
+          phSubject: "Message subject",
+          phMessage: "Your message...",
+          btnSend: "Send message",
+          btnSending: "Sending...",
+          statusSent: "Message sent successfully!",
+          statusError: "Unable to send the message right now. Please reach out on LinkedIn.",
+          statusUnconfigured: "Form ready: add your Formspree endpoint in index.html to receive messages without exposing any email address. Meanwhile, feel free to reach out on LinkedIn."
+        }
+      };
+
+      var currentLang = localStorage.getItem("portfolio_lang") === "en" ? "en" : "fr";
+
+      function applyLanguage(lang) {
+        currentLang = lang;
+        localStorage.setItem("portfolio_lang", lang);
+        var dict = I18N[lang];
+        document.documentElement.lang = lang;
+        document.title = dict.pageTitle;
+
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n");
+          if (dict[key]) el.textContent = dict[key];
+        });
+
+        document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
+          var key = el.getAttribute("data-i18n-placeholder");
+          if (dict[key]) el.setAttribute("placeholder", dict[key]);
+        });
+
+        var toggle = document.getElementById("lang-toggle");
+        if (toggle) {
+          toggle.textContent = dict.toggleLabel;
+          toggle.setAttribute("aria-label", lang === "fr" ? "Switch to English" : "Passer en français");
+        }
+      }
+
+      var toggleBtn = document.getElementById("lang-toggle");
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", function () {
+          applyLanguage(currentLang === "fr" ? "en" : "fr");
+        });
+      }
+
+      var form = document.getElementById("contact-form");
+      var statusEl = document.getElementById("form-status");
+      var submitBtn = document.getElementById("submit-btn");
+
+      if (form && statusEl && submitBtn) {
+        form.addEventListener("submit", async function (e) {
+          e.preventDefault();
+          var dict = I18N[currentLang];
+
+          if (!FORM_ENDPOINT) {
+            statusEl.textContent = dict.statusUnconfigured;
+            statusEl.className = "form-status is-info";
+            statusEl.hidden = false;
+            return;
+          }
+
+          submitBtn.disabled = true;
+          submitBtn.textContent = dict.btnSending;
+          statusEl.hidden = true;
+
+          try {
+            var res = await fetch(FORM_ENDPOINT, {
+              method: "POST",
+              headers: {
+                Accept: "application/json",
+                "Content-Type": "application/json"
+              },
+              body: JSON.stringify({
+                name: document.getElementById("contact-name").value.trim(),
+                email: document.getElementById("contact-reply").value.trim(),
+                _subject: document.getElementById("contact-subject").value.trim(),
+                subject: document.getElementById("contact-subject").value.trim(),
+                message: document.getElementById("contact-message").value.trim()
+              })
+            });
+
+            if (res.ok) {
+              form.reset();
+              statusEl.textContent = dict.statusSent;
+              statusEl.className = "form-status is-success";
+            } else {
+              statusEl.textContent = dict.statusError;
+              statusEl.className = "form-status is-error";
+            }
+          } catch (_) {
+            statusEl.textContent = dict.statusError;
+            statusEl.className = "form-status is-error";
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = dict.btnSend;
+            statusEl.hidden = false;
+          }
+        });
+      }
+
+      applyLanguage(currentLang);
+    })();
+  </script>
+</body>
+</html>
