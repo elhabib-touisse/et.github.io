@@ -5,7 +5,7 @@ Portfolio personnel sobre (thème sombre, bilingue FR / EN, HTML/CSS pur sans é
 ## Contenu
 
 - **En-tête** : photo de profil, accroche (Machine Learning, Deep Learning, mathématiques appliquées, programmation GPU), liens vers GitHub (`elhabib-touisse`) et LinkedIn (`elhabibtouisse`), et bouton de bascule **FR / EN**.
-- **Projets** : liens directs vers les dépôts GitHub (`survival-analysis-aml`, `survival-ml-pycox`, `airquality`, `localisation`, `bjj-grappling-data-analysis1`).
+- **Projets** : liens directs vers les dépôts GitHub (`kkbox`, `survival-analysis-aml`, `survival-ml-pycox`, `airquality`, `localisation`, `bjj-grappling-data-analysis1`).
 - **Contactez-moi** : formulaire Formspree sans aucune exposition d'adresse email sur le site.
 
 ## Hébergement sur GitHub Pages
